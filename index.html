@@ -1,0 +1,165 @@
+<!doctype html>
+<html lang="fa" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#0c1721">
+<title>نقشه راه جامع مدیریت و رهبری | Management</title>
+<meta name="description" content="نقشه ذهنی تعاملی و جامع مدیریت، خودرهبری، توسعه قابلیت‌های رهبری و اصول کاربردی مدیریت.">
+
+<meta property="og:type" content="website">
+<meta property="og:title" content="نقشه راه جامع مدیریت و رهبری">
+<meta property="og:description" content="یک نقشه ذهنی تعاملی و سیستماتیک برای یادگیری و توسعه مهارت‌های مدیریت و رهبری.">
+<meta property="og:url" content="https://mhnyz.github.io/Managment/">
+<meta property="og:image" content="https://mhnyz.github.io/Managment/preview.jpg">
+
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="نقشه راه جامع مدیریت و رهبری">
+<meta name="twitter:description" content="نقشه ذهنی تعاملی مدیریت و رهبری">
+<meta name="twitter:image" content="https://mhnyz.github.io/Managment/preview.jpg">
+<style>
+@import url('https://fonts.googleapis.com/css2?family=Vazirmatn:wght@300;400;500;600;700;800&display=swap');
+:root{--bg:#0c1721;--card:#172a36;--card2:#1d3541;--line:#4d9a99;--mint:#75d9c7;--blue:#91baff;--text:#eff7f8;--muted:#a9bec6;--gold:#f1ca7b}
+*{box-sizing:border-box}
+body{margin:0;background:radial-gradient(ellipse at 50% 0%,#1a3542 0,var(--bg) 58%);color:var(--text);font-family:Vazirmatn,Tahoma,sans-serif;line-height:1.85}
+button{font:inherit}
+.app{max-width:1100px;margin:auto;padding:18px 14px 42px}
+header{text-align:center;padding:12px 8px 20px}
+.creator{font-size:.72rem;font-weight:300;color:#91aab2;letter-spacing:0;margin-bottom:7px}.kicker{font-size:.78rem;color:var(--mint)}
+h1{font-size:clamp(1.35rem,4vw,2rem);margin:4px 0 5px}
+header p{color:var(--muted);font-size:.9rem;margin:0}
+.hint{display:inline-block;margin-top:12px;padding:7px 13px;border:1px solid #345762;border-radius:30px;color:#c5e6e1;font-size:.78rem;background:#132832}
+.map{position:relative;max-width:950px;margin:10px auto 0;padding:8px 0}
+.root-wrap{display:flex;justify-content:center;position:relative;margin-bottom:26px}
+.root{background:linear-gradient(135deg,#245b59,#1c3a49);border:1px solid var(--mint);border-radius:18px;padding:15px 24px;min-width:min(310px,90%);text-align:center;box-shadow:0 12px 32px #0004}
+.root strong{font-size:1.08rem}
+.root small{display:block;color:#c7e8e2;font-size:.78rem;margin-top:3px}
+.root-wrap:after{content:"";position:absolute;top:100%;height:27px;width:2px;background:var(--line)}
+.branches{display:grid;grid-template-columns:1fr 1fr 1fr;gap:18px;position:relative}
+.branches:before{content:"";position:absolute;top:-1px;left:16.6%;right:16.6%;height:2px;background:var(--line)}
+.branch{position:relative;min-width:0;padding-top:22px}
+.branch:before{content:"";position:absolute;top:0;right:50%;height:22px;width:2px;background:var(--line)}
+.branch-head{width:100%;min-height:78px;border:1px solid #47717b;border-radius:15px;background:linear-gradient(145deg,#203b48,#172b37);color:var(--text);padding:12px;text-align:right;display:flex;align-items:center;gap:10px;cursor:pointer;transition:.25s}
+.branch-head:hover,.branch-head.active{border-color:var(--mint);background:#1d3b43;transform:translateY(-2px)}
+.badge{width:34px;height:34px;flex:0 0 34px;border-radius:50%;display:grid;place-items:center;background:#28535b;color:var(--mint);font-weight:700}
+.branch-title{font-size:.9rem;font-weight:600;line-height:1.55}
+.branch-title small{display:block;color:var(--muted);font-size:.72rem;font-weight:300}
+.branch-children{display:none;position:relative;margin:13px 0 0;padding-right:19px}
+.branch-children.open{display:block;animation:show .3s ease}
+.branch-children:before{content:"";position:absolute;right:5px;top:0;bottom:17px;width:2px;background:#376a70}
+.child{position:relative;margin:0 0 9px}
+.child:before{content:"";position:absolute;right:-14px;top:22px;width:14px;height:2px;background:#376a70}
+.node{width:100%;border:1px solid #2f505d;border-radius:12px;background:#142631;color:var(--text);padding:10px 12px;text-align:right;display:flex;align-items:center;justify-content:space-between;gap:8px;cursor:pointer;min-height:49px;transition:.2s}
+.node:hover,.node.active{border-color:#6acbbb;background:#1a3740}
+.node span:first-child{font-size:.83rem;font-weight:500}
+.arrow{color:var(--mint);font-size:1.05rem;transition:transform .2s}
+.node.active .arrow{transform:rotate(90deg)}
+.detail{display:none;margin:7px 0 8px;padding:13px 13px;background:#10212b;border:1px solid #2d505c;border-radius:12px;color:#dce9ec;font-size:.82rem;animation:show .25s ease}
+.detail.open{display:block}
+.detail h3{margin:0 0 7px;color:var(--mint);font-size:.92rem}
+.detail h4{margin:13px 0 5px;color:var(--blue);font-size:.84rem}
+.detail p{margin:5px 0}
+.detail ul,.detail ol{padding-right:20px;margin:5px 0}
+.detail li{padding:2px 0}
+.tip{margin-top:9px;padding:9px 11px;border-right:3px solid var(--gold);background:#292e2a;border-radius:8px;color:#f2e6ca}
+.output{margin-top:9px;padding:9px 11px;border:1px solid #315d62;border-radius:9px;background:#17343a}
+.output b{color:var(--mint)}
+.grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:7px;margin:8px 0}
+.mini{background:#1a303a;border:1px solid #2b4c58;border-radius:9px;padding:8px}
+.mini b{display:block;color:var(--mint);font-size:.8rem}
+.matrix{width:100%;border-collapse:collapse;font-size:.72rem;margin:8px 0}
+.matrix th,.matrix td{border:1px solid #34515c;padding:6px;text-align:right;vertical-align:top}
+.matrix th{background:#203c47;color:#c8e9e3}.matrix td{background:#162a34}
+.formula{text-align:center;background:#292e2a;color:var(--gold);padding:8px;border-radius:8px;margin:8px 0;font-weight:600}
+.bottom{text-align:center;margin:20px auto 0;color:#8da5ae;font-size:.74rem}
+.controls{display:flex;gap:8px;justify-content:center;margin:16px auto 0;max-width:440px}
+.controls button{background:#172d39;border:1px solid #365764;border-radius:12px;color:var(--text);padding:9px 17px;cursor:pointer;min-height:44px}
+.controls button:disabled{opacity:.35}
+@keyframes show{from{opacity:0;transform:translateY(-5px)}to{opacity:1;transform:translateY(0)}}
+@media(max-width:760px){
+ .app{padding:10px 10px 30px}
+ .branches{grid-template-columns:1fr;gap:14px;padding:0 2px}
+ .branches:before{display:none}
+ .branch{padding:0 18px 0 0}
+ .branch:before{right:5px;top:0;height:22px}
+ .branch-head{min-height:65px;padding:10px 11px}
+ .branch-children{margin-top:9px;padding-right:17px}
+ .child:before{right:-12px;width:12px}
+ .grid{grid-template-columns:1fr}
+ .detail{font-size:.81rem}
+ .root-wrap{margin-bottom:20px}
+ .root-wrap:after{height:21px}
+}
+@media(prefers-reduced-motion:reduce){*,*:before,*:after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+<main class="app">
+<header>
+<div class="creator">ایجاد شده توسط محسن یزدانی</div>
+<div class="kicker">نقشه ذهنی تعاملی | مسیر یادگیری و توسعه مدیر</div>
+<h1>خودرهبری مدیر و توسعه قابلیت‌های رهبری شخصی</h1>
+<p>از خودشناسی تا اثرگذاری؛ یک نقشه شاخه‌ای، مرحله‌به‌مرحله و کاربردی</p>
+<div class="hint">برای باز کردن هر شاخه یا زیرشاخه، روی گره آن کلیک کنید</div>
+</header>
+
+<div class="map">
+<div class="root-wrap"><div class="root"><strong>خودرهبری مدیر</strong><small>شناخت خود ← شناخت موقعیت ← انتخاب مسیر ← تمرین ← ارزیابی</small></div></div>
+<div class="branches">
+
+<!-- branch 1 -->
+<section class="branch">
+<button class="branch-head" aria-expanded="false"><span class="badge">۱</span><span class="branch-title">اصول راهنمای توسعه رهبری<small>شش اصل بنیادین و جهت‌دهنده</small></span><span class="arrow">⌄</span></button>
+<div class="branch-children">
+<div class="child"><button class="node"><span>مالکیت شخصی برنامه</span><span class="arrow">‹</span></button><div class="detail"><h3>مالکیت شخصی برنامه</h3><p>مدیر خود طراح، مجری و پاسخگوی برنامه توسعه خویش است؛ منتور و منابع انسانی تسهیل‌گرند، نه مالک برنامه.</p><div class="tip">اقدام: برای هر هدف، یک رفتار، موعد و معیار پیگیری را شخصاً تعیین کنید.</div></div></div>
+<div class="child"><button class="node"><span>اتکا به داده‌های چندگانه</span><span class="arrow">‹</span></button><div class="detail"><h3>داده‌های چندگانه</h3><p>خودسنجی را با بازخورد ۳۶۰ درجه، مشاهده رفتار و شواهد عملکرد تکمیل کنید تا نقاط کور آشکار شوند.</p><div class="tip">به‌جای پرسش کلی، درباره رفتار مشخص در یک موقعیت واقعی بازخورد بگیرید.</div></div></div>
+<div class="child"><button class="node"><span>موقعیت‌محوری رهبری</span><span class="arrow">‹</span></button><div class="detail"><h3>موقعیت‌محوری</h3><p>سبک برتر و ثابتی برای همه شرایط وجود ندارد؛ رفتار را با تیم، کار، فرهنگ و فوریت هماهنگ کنید.</p><div class="tip">پیش از انتخاب سبک، شایستگی افراد، ابهام کار و میزان حمایت لازم را بسنجید.</div></div></div>
+<div class="child"><button class="node"><span>تمرکز؛ کمتر اما عمیق‌تر</span><span class="arrow">‹</span></button><div class="detail"><h3>اصل تمرکز</h3><p>در هر دوره فقط ۲ تا ۳ هدف توسعه انتخاب کنید تا تمرین و تغییر رفتاری عمق پیدا کند.</p><div class="tip">اولویت را بر اساس اثر بر نقش فعلی و امکان تمرین واقعی تعیین کنید.</div></div></div>
+<div class="child"><button class="node"><span>یادگیری تجربی ۷۰–۲۰–۱۰</span><span class="arrow">‹</span></button><div class="detail"><h3>الگوی ۷۰–۲۰–۱۰</h3><div class="grid"><div class="mini"><b>۷۰٪ تجربه</b>تجربه‌های چالش‌برانگیز کاری</div><div class="mini"><b>۲۰٪ تعامل</b>بازخورد، منتور و همکاران</div><div class="mini"><b>۱۰٪ آموزش</b>مطالعه و آموزش رسمی</div></div><p>این الگو راهنمای طراحی توسعه است، نه نسبت قطعی و یکسان برای همه افراد.</p></div></div>
+<div class="child"><button class="node"><span>ماهیت چرخه‌ای توسعه</span><span class="arrow">‹</span></button><div class="detail"><h3>چرخه‌ای و مستمر</h3><p>پس از ارزیابی هر دوره، پروفایل با داده‌های تازه به‌روز و چرخه از خودشناسی دوباره آغاز می‌شود.</p><div class="tip">بازبینی هفتگی، ماهانه و سه‌ماهه را در تقویم تثبیت کنید.</div></div></div>
+</div></section>
+
+<!-- branch 2 -->
+<section class="branch">
+<button class="branch-head" aria-expanded="false"><span class="badge">۲</span><span class="branch-title">چرخه اجرایی هفت‌مرحله‌ای<small>مسیر اصلی خودرهبری مدیر</small></span><span class="arrow">⌄</span></button>
+<div class="branch-children">
+<div class="child"><button class="node"><span>گام ۱ | خودشناسی و خودآگاهی</span><span class="arrow">‹</span></button><div class="detail"><h3>۱. خودشناسی (Self-Awareness)</h3><p><b>پرسش کلیدی:</b> من اکنون چگونه رهبری‌ام؟ هدف، ساخت تصویری صادقانه و مستند از سبک فعلی است.</p><h4>شش مؤلفه بررسی</h4><ol><li><b>ارزش‌ها و شخصیت:</b> پنج ارزش محوری همراه با شاهد رفتاری شش ماه اخیر؛ استفاده تأملی از Big Five.</li><li><b>توانایی‌ها:</b> امتیاز ۱ تا ۵ به ده توانایی محوری، همراه با شواهد.</li><li><b>انگیزش:</b> توزیع ۱۰۰ امتیاز میان نیازهای مک‌کللند: موفقیت، قدرت و پیوندجویی؛ شناسایی باورهای محدودکننده.</li><li><b>تصمیم‌گیری:</b> تحلیل سه تصمیم موفق، ناموفق و مبهم اخیر.</li><li><b>سبک رهبری:</b> بررسی شش سبک گلمن یا MLQ همراه با شواهد رفتاری.</li><li><b>اثر بر دیگران:</b> بازخورد ۳۶۰ درجه و پرسش شروع/توقف/ادامه از ۸ تا ۱۲ نفر.</li></ol><h4>ماتریس کشف نقاط کور</h4><table class="matrix"><tr><th>خود / دیگران</th><th>دیگران بالا</th><th>دیگران پایین</th></tr><tr><th>من بالا</th><td>قوت تأییدشده</td><td>نقطه کور؛ بررسی اختلاف برداشت</td></tr><tr><th>من پایین</th><td>قوت پنهان</td><td>ضعف تأییدشده</td></tr></table><div class="output"><b>خروجی:</b> پروفایل یک‌صفحه‌ای رهبری فعلی.</div></div></div>
+<div class="child"><button class="node"><span>گام ۲ | شناخت موقعیت و الزامات</span><span class="arrow">‹</span></button><div class="detail"><h3>۲. شناخت موقعیت (Situational Demands)</h3><p><b>پرسش کلیدی:</b> موقعیت من چه می‌طلبد؟ رفتار موردنیاز را بر اساس واقعیت نقش تعیین کنید.</p><h4>پنج لایه ارزیابی</h4><ol><li>تیم: شایستگی و تعهد</li><li>کار: پیچیدگی و ابهام</li><li>سازمان: فرهنگ و اختیارات</li><li>محیط بیرونی: نوسانات بازار</li><li>آینده: چالش‌های ۲ تا ۳ سال آتی</li></ol><h4>تطبیق سبک با موقعیت</h4><ul><li>بحران و فوریت ← دستوری و ساختاردهنده</li><li>تغییر و جهت جدید ← چشم‌اندازی و تحول‌آفرین</li><li>تیم مشتاق اما کم‌مهارت ← مربیگرانه و حمایتی</li><li>تیم متخصص و بالغ ← تفویضی و مشارکتی</li><li>تیم آسیب‌دیده و کم‌اعتماد ← پیوندگرا</li></ul><p>در گفت‌وگو با مافوق، انتظارات ۱۲ماهه، رفتارهای تسهیل‌گر/مانع، تعریف موفقیت دوساله و حمایت‌های موجود را روشن کنید.</p><div class="output"><b>خروجی:</b> بیانیه الزامات رهبری.</div></div></div>
+<div class="child"><button class="node"><span>گام ۳ | خودهدایتی و منشور رهبری</span><span class="arrow">‹</span></button><div class="detail"><h3>۳. خودهدایتی (Self-Direction & Leadership Charter)</h3><p><b>پرسش کلیدی:</b> باید چه رهبری باشم؟</p><ol><li><b>چشم‌انداز:</b> تکنیک نقطه ستایش؛ تصور کنید اعضای تیم در پایان دوره مدیریت بابت چه اثری از شما یاد می‌کنند.</li><li><b>ارزش‌های عملیاتی:</b> ۴ تا ۶ ارزش با تعریف، نشانه رفتاری روزمره و رفتار مورد انتظار زیر فشار.</li><li><b>اهداف SMART سه افقی:</b> سه‌ماهه (رفتار و سازوکار)، ۶ تا ۱۲ماهه (نتیجه تیمی)، ۲ تا ۳ساله (اثر و جانشین‌پروری).</li></ol><div class="tip">ارزش «شفافیت» را به رفتار قابل مشاهده تبدیل کنید؛ مثلاً بیان زودهنگام ریسک‌ها بدون سرزنش.</div><div class="output"><b>خروجی:</b> منشور رهبری شخصی یک تا دو صفحه‌ای.</div></div></div>
+<div class="child"><button class="node"><span>گام ۴ | تحلیل شکاف</span><span class="arrow">‹</span></button><div class="detail"><h3>۴. تحلیل شکاف (Gap Analysis)</h3><p><b>پرسش کلیدی:</b> فاصله من تا وضعیت مطلوب چقدر است؟</p><ol><li>تعیین ۸ تا ۱۲ شایستگی لازم.</li><li>امتیازدهی سطح فعلی و مطلوب از ۱ تا ۵.</li><li>محاسبه شکاف: مطلوب منهای فعلی.</li><li>امتیازدهی اهمیت موقعیت از ۱ تا ۵.</li><li>اولویت‌بندی و انتخاب ۲ تا ۳ شکاف حیاتی.</li></ol><div class="formula">اولویت = اندازه شکاف × اهمیت موقعیت</div><h4>چهار نوع شکاف</h4><ul><li><b>دانش:</b> نمی‌دانم چگونه ← مطالعه و مشاوره</li><li><b>مهارت:</b> می‌دانم اما مسلط نیستم ← تمرین عمدی و مربیگری</li><li><b>نگرش/باور:</b> لازم نمی‌دانم یا می‌ترسم ← بازخورد و منتور</li><li><b>فرصت:</b> موقعیت تمرین ندارم ← تفویض یا تغییر نقش</li></ul><p>برای ریشه‌یابی، روش ۵ چرا را به‌کار ببرید.</p><div class="output"><b>خروجی:</b> نقشه اولویت‌دار شکاف‌ها.</div></div></div>
+<div class="child"><button class="node"><span>گام ۵ | طراحی برنامه توسعه</span><span class="arrow">‹</span></button><div class="detail"><h3>۵. طراحی برنامه توسعه (Development Plan)</h3><p><b>پرسش کلیدی:</b> چگونه فاصله را پر کنم؟</p><h4>اجزای کارت توسعه</h4><ul><li>تغییر رفتاری: از ... به ...</li><li>شاخص‌های عددی یا رفتاری موفقیت</li><li>ترکیب اقدامات ۷۰–۲۰–۱۰</li><li>حامیان و زمان‌بندی</li></ul><h4>چهار نقش حامی</h4><div class="grid"><div class="mini"><b>منتور</b>نگاه بیرونی و تجربه</div><div class="mini"><b>شریک پاسخگویی</b>پیگیری تعهدها</div><div class="mini"><b>مافوق</b>منابع و دامنه امن خطا</div><div class="mini"><b>کوچ/مربی</b>پرسشگری و تمرین</div></div><p><b>If–Then:</b> «اگر در موقعیت خطر قرار گرفتم، آنگاه رفتار جایگزین از پیش تعیین‌شده را انجام می‌دهم.»</p><div class="output"><b>خروجی:</b> حداکثر سه کارت توسعه و تقویم اجرایی.</div></div></div>
+<div class="child"><button class="node"><span>گام ۶ | اجرا و تمرین</span><span class="arrow">‹</span></button><div class="detail"><h3>۶. اجرا و تمرین (Execution & Practice)</h3><p><b>پرسش کلیدی:</b> چگونه عملاً تغییر کنم؟</p><h4>ریتم اجرایی</h4><ul><li><b>هفتگی، ۱۵ دقیقه:</b> یادداشت انعکاسی پنج‌پرسشی و تعیین موقعیت تمرین.</li><li><b>ماهانه، ۴۵ تا ۶۰ دقیقه:</b> جلسه با منتور یا شریک پاسخگویی.</li><li><b>سه‌ماهه، ۲ ساعت:</b> بازنگری منشور و کارت‌های توسعه.</li></ul><h4>چهار اصل تمرین مؤثر</h4><ol><li>شروع با اقدام کوچک در ۱۴ روز اول</li><li>تعیین دقیق کجا و کی برای رفتار جدید</li><li>گرفتن بازخورد فوری</li><li>اعلام تعهد رفتاری به تیم، در صورت تناسب</li></ol><div class="tip">پنج پرسش هفتگی: چه رفتاری تمرین شد؟ کجا مؤثر بود؟ شواهد چه بود؟ چه مانعی وجود داشت؟ هفته بعد چه چیزی تغییر می‌کند؟</div><div class="output"><b>خروجی:</b> رفتار جدید در کار روزانه و یادداشت‌های انعکاسی.</div></div></div>
+<div class="child"><button class="node"><span>گام ۷ | ارزیابی و بازنگری</span><span class="arrow">‹</span></button><div class="detail"><h3>۷. ارزیابی و بازنگری (Evaluation & Review)</h3><p><b>پرسش کلیدی:</b> چه تغییری حاصل شد؟</p><h4>سه سطح ارزیابی کرک‌پاتریک</h4><ol><li><b>واکنش:</b> مفید بودن تجربه‌ها و اقدامات، امتیاز ۱ تا ۵.</li><li><b>یادگیری:</b> بینش و دانش حاصل‌شده در یادداشت‌ها.</li><li><b>رفتار و نتیجه:</b> تغییر رفتاری با نظرسنجی پالس، شاخص کارت و بازخورد ۳۶۰ درجه مجدد در پایان دوره ۶ تا ۱۲ماهه.</li></ol><p>در پایان دوره، اهداف محقق‌شده، رفتارهای پایدارنشده، موانع و اولویت‌های بعدی را بررسی کنید.</p><div class="output"><b>خروجی:</b> گزارش پایان دوره و پروفایل به‌روزشده؛ سپس بازگشت به گام اول.</div></div></div>
+</div></section>
+
+<!-- branch 3 -->
+<section class="branch">
+<button class="branch-head" aria-expanded="false"><span class="badge">۳</span><span class="branch-title">مفاهیم مکمل مدیریت و رهبری<small>چارچوب‌های نظری برای فهم اثرگذاری</small></span><span class="arrow">⌄</span></button>
+<div class="branch-children">
+<div class="child"><button class="node"><span>تمایز مدیریت و رهبری | جان کاتر</span><span class="arrow">‹</span></button><div class="detail"><h3>مدیریت و رهبری (دیدگاه جان کاتر)</h3><div class="grid"><div class="mini"><b>مدیریت</b>مواجهه با پیچیدگی؛ برنامه‌ریزی، بودجه‌بندی، سازمان‌دهی و کنترل برای نظم و کارایی.</div><div class="mini"><b>رهبری</b>مواجهه با تغییر؛ تعیین جهت، چشم‌انداز، همسوسازی و انگیزش برای تحول.</div></div><p><b>رهبری مدیریتی:</b> مدیریت بدون رهبری به بوروکراسی ایستا و رهبری بدون مدیریت به حرکت الهام‌بخش اما فاقد انسجام اجرایی می‌انجامد؛ سازمان به هر دو نیاز دارد.</p><div class="tip">در هر تغییر، هم چرایی و جهت را روشن کنید و هم برنامه، منابع، مسئولیت و کنترل اجرا را تعیین کنید.</div></div></div>
+<div class="child"><button class="node"><span>سه پایه اثرگذاری و قدرت</span><span class="arrow">‹</span></button><div class="detail"><h3>سه پایه اثرگذاری و قدرت</h3><ol><li><b>اقتدار رسمی (Formal Authority):</b> اختیار ناشی از جایگاه سازمانی؛ ایجاد اطاعت در چارچوب وظیفه.</li><li><b>نفوذ (Influence):</b> تغییر رفتار بدون فرمان از طریق تخصص، استدلال و شبکه روابط؛ ایجاد همکاری فعال.</li><li><b>اعتبار شخصی (Personal Credibility):</b> باور به صداقت و شایستگی از طریق تطابق گفتار و رفتار؛ زمینه‌ساز تعهد داوطلبانه.</li></ol><div class="tip">برای اثرگذاری پایدار، به عنوان سازمانی اکتفا نکنید؛ تخصص و قابلیت اتکای رفتاری را تقویت کنید.</div></div></div>
+<div class="child"><button class="node"><span>تئوری‌های اقتضایی و معاصر</span><span class="arrow">‹</span></button><div class="detail"><h3>تئوری‌های اقتضایی و معاصر رهبری</h3><h4>هرسی و بلانچارد</h4><p>تطبیق چهار سبک با آمادگی پیرو برای یک کار مشخص: S1 هدایتی، S2 مربیگرانه، S3 حمایتی، S4 واگذارکننده؛ سطوح آمادگی با D1 تا D4 توصیف می‌شوند.</p><h4>مسیر–هدف هاوس</h4><p>رهبر مسیر رسیدن به هدف را هموار می‌کند؛ سبک‌های دستوری، حمایتی، مشارکتی و پیشرفت‌گرا بر اساس ویژگی پیرو و محیط انتخاب می‌شوند.</p><h4>مبادله رهبر–عضو (LMX)</h4><p>کیفیت رابطه دوتایی با اعضا متفاوت است؛ مدیر باید فرصت‌ها، اطلاعات، حمایت و مسئولیت‌ها را عادلانه مدیریت کند.</p><h4>رهبری تحول‌آفرین</h4><p>چهار مؤلفه: نفوذ آرمانی، انگیزش الهام‌بخش، تحریک فکری و ملاحظه فردی.</p><div class="tip">این نظریه‌ها نسخه ثابت نیستند؛ هرکدام لنزی برای تشخیص موقعیت و انتخاب رفتار مناسب فراهم می‌کنند.</div></div></div>
+</div></section>
+</div>
+</div>
+<div class="controls"><button id="collapse">بستن همه شاخه‌ها</button><button id="expand">باز کردن شاخه‌های اصلی</button></div>
+<p class="bottom">نقشه شاخه‌ای تعاملی • روی گره‌ها کلیک کنید تا محتوا در همان مسیر باز شود.</p>
+</main>
+<script>
+const heads=[...document.querySelectorAll('.branch-head')];
+heads.forEach(h=>h.addEventListener('click',()=>{
+ const panel=h.nextElementSibling,open=!panel.classList.contains('open');
+ panel.classList.toggle('open',open);h.classList.toggle('active',open);h.setAttribute('aria-expanded',open);
+}));
+document.querySelectorAll('.node').forEach(n=>n.addEventListener('click',()=>{
+ const d=n.nextElementSibling,was=d.classList.contains('open');
+ const siblings=n.closest('.branch-children');
+ siblings.querySelectorAll('.detail').forEach(x=>x.classList.remove('open'));
+ siblings.querySelectorAll('.node').forEach(x=>x.classList.remove('active'));
+ if(!was){d.classList.add('open');n.classList.add('active')}
+}));
+document.getElementById('collapse').onclick=()=>{document.querySelectorAll('.branch-children,.detail').forEach(x=>x.classList.remove('open'));heads.forEach(h=>{h.classList.remove('active');h.setAttribute('aria-expanded','false')});document.querySelectorAll('.node').forEach(n=>n.classList.remove('active'))};
+document.getElementById('expand').onclick=()=>heads.forEach(h=>{h.nextElementSibling.classList.add('open');h.classList.add('active');h.setAttribute('aria-expanded','true')});
+</script>
+</body>
+</html>
